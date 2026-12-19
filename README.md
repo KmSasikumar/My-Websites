@@ -46,6 +46,6 @@ Use the "View Docs" links in the table above to navigate to the detailed documen
 
 ## 👨‍💻 Author
 **K. Sasi Kumar**
-* 🎓 VIT Bhopal University
+* 🎓 Vellore Institute of Technology — B.Tech CSE graduate, July 2026
 * 📧 Kommamani012@gmail.com
 * 📱 +91 8985037606
